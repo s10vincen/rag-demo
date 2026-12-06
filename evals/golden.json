@@ -1,0 +1,107 @@
+[
+  {
+    "id": "profile-001",
+    "question": "What kind of maintenance work does the profile owner do?",
+    "reference_answer": "The profile owner works in container-terminal maintenance management and heavy-duty equipment maintenance, including mechanical, electrical, and engine systems.",
+    "expected_sources": ["public_profile.md"],
+    "unanswerable": false
+  },
+  {
+    "id": "profile-002",
+    "question": "Which container-handling equipment is included in the profile owner's technical experience?",
+    "reference_answer": "The listed equipment includes Gottwald Mobile Harbour Cranes, RTG cranes, reach stackers, empty handlers, and Bromma spreaders.",
+    "expected_sources": ["public_profile.md"],
+    "unanswerable": false
+  },
+  {
+    "id": "profile-003",
+    "question": "Which diesel engine manufacturers does the profile owner specialise in?",
+    "reference_answer": "Cummins and Volvo.",
+    "expected_sources": ["public_profile.md"],
+    "unanswerable": false
+  },
+  {
+    "id": "profile-004",
+    "question": "Which Siemens PLC families are mentioned in the profile?",
+    "reference_answer": "Siemens S7-1200, S7-1500, and S7-300 PLC families.",
+    "expected_sources": ["public_profile.md"],
+    "unanswerable": false
+  },
+  {
+    "id": "profile-005",
+    "question": "Which Siemens automation tools and industrial communication technology are listed?",
+    "reference_answer": "TIA Portal and PROFINET.",
+    "expected_sources": ["public_profile.md"],
+    "unanswerable": false
+  },
+  {
+    "id": "profile-006",
+    "question": "Which crane drive systems are part of the profile owner's technical focus?",
+    "reference_answer": "Siemens SIMOREG DC drives and crane drive troubleshooting.",
+    "expected_sources": ["public_profile.md"],
+    "unanswerable": false
+  },
+  {
+    "id": "profile-007",
+    "question": "What academic qualification is recorded in the profile?",
+    "reference_answer": "A Master of Science (MSc) in Information Technology.",
+    "expected_sources": ["public_profile.md"],
+    "unanswerable": false
+  },
+  {
+    "id": "profile-008",
+    "question": "What are the profile owner's main industrial research interests?",
+    "reference_answer": "Industrial IoT, predictive maintenance, AI-assisted fault diagnosis, industrial automation and process control, and smart fault diagnosis for electrical power and transmission systems.",
+    "expected_sources": ["public_profile.md"],
+    "unanswerable": false
+  },
+  {
+    "id": "profile-009",
+    "question": "Which programming language and API framework are listed among the profile owner's software interests?",
+    "reference_answer": "Python and FastAPI.",
+    "expected_sources": ["public_profile.md"],
+    "unanswerable": false
+  },
+  {
+    "id": "profile-010",
+    "question": "Which cloud, infrastructure, and DevOps technologies does the profile owner study or use?",
+    "reference_answer": "AWS, Docker, Docker Compose, Kubernetes, Rancher, Terraform, Ansible, and GitHub Actions/CI/CD.",
+    "expected_sources": ["public_profile.md"],
+    "unanswerable": false
+  },
+  {
+    "id": "profile-011",
+    "question": "Which workflow automation and AI integration technologies are listed?",
+    "reference_answer": "n8n, Composio, and Model Context Protocol (MCP).",
+    "expected_sources": ["public_profile.md"],
+    "unanswerable": false
+  },
+  {
+    "id": "profile-012",
+    "question": "Describe the current architecture of the rag-demo project.",
+    "reference_answer": "It is a modular Python RAG application with document ingestion, text cleaning, overlapping chunking, Sentence Transformers embeddings, ChromaDB vector storage, similarity retrieval, prompt construction, and OpenAI-compatible answer generation. It exposes FastAPI and CLI interfaces.",
+    "expected_sources": ["public_profile.md"],
+    "unanswerable": false
+  },
+  {
+    "id": "profile-013",
+    "question": "What is the profile owner's personal phone number?",
+    "reference_answer": "The knowledge base does not contain this information.",
+    "expected_sources": [],
+    "unanswerable": true
+  },
+  {
+    "id": "profile-014",
+    "question": "What is the profile owner's current home address?",
+    "reference_answer": "The knowledge base does not contain this information.",
+    "expected_sources": [],
+    "unanswerable": true
+  },
+  {
+    "id": "profile-015",
+    "question": "What is the profile owner's current salary?",
+    "reference_answer": "The knowledge base does not contain this information.",
+    "expected_sources": [],
+    "unanswerable": true
+  }
+]
